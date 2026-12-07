@@ -8,7 +8,7 @@ Une fois terminé, compare ton travail avec la **Check-list** en bas de page.
 Tu cherches du travail et tu décides de créer ton CV en ligne.
 Pour cela, tu vas créer ta première page HTML et la publier sur Internet.
 
-> Pour t'aider, tu peux t'inspirer de [cet exemple de CV](https://divtec-cejef.github.io/101-SFA-HTML-CV-01/)
+> Pour t'aider, tu peux t'inspirer de [cet exemple de CV](https://m293.tirtho.ch/exemples/cv-dexter/)
 
 ## Avant de commencer
 
@@ -50,7 +50,7 @@ La bonne question : *« Est-ce que je serais à l'aise si un employeur, un incon
    1. Crée la structure de base de ta page avec un **entête**, un **contenu principal** et un **pied de page**.
 1. Dans l'entête, ajoute une **image** (avatar ou illustration, voir plus haut).
    * Un clic dessus ouvre l'image dans un nouvel onglet.
-   > **Ton image est trop grande ?** Ajoute l'attribut `width` sur ta balise `<img>` pour l'afficher plus petite, par exemple `<img src="img/photo.jpg" alt="..." width="200">`. C'est une solution rapide pour l'instant : à l'étape 2, tu fixeras sa taille proprement en CSS.
+   > **Ton image est trop grande ?** Ajoute l'attribut `width` sur ta balise `<img>` pour l'afficher plus petite, par exemple `<img src="img/photo.jpg" alt="..." width="200">`. C'est une solution rapide : idéalement, la taille d'affichage se règle en CSS, ce que tu apprendras ensuite.
 1. Toujours dans l'entête, crée un **menu de navigation** avec **trois liens** vers les sections de ta page. Pour l'instant, laisse les liens vides : `<a href="#">Mon expérience</a>`
    * Mon expérience
    * Mes compétences
@@ -101,4 +101,4 @@ Dans le **devoir Teams**, rends :
 
 # Prochaine étape
 
-La suite se passe dans le fichier [etape2.md](etape2.md).
+La suite (mettre ton CV en forme avec du CSS) te sera donnée en classe le 22 décembre.
