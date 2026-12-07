@@ -23,8 +23,8 @@ Termine les **modules 4 à 6 de Nuxy** : premiers pas en CSS, couleurs, cascade.
     * Change la couleur de fond d'un élément ;
     * Change l'alignement d'un texte ;
     * Modifie la taille de 2-3 textes ;
-    * Ajoute un effet de survol (changement de couleur, soulignement) aux liens de ton menu ;
-    * Utilise au moins une **classe** (`class="..."` en HTML, `.nom` en CSS).
+    * Personnalise l'effet de survol des liens de ton menu (couleur, soulignement), le `a:hover` de base ne suffit pas ;
+    * Fixe la largeur d'affichage de ta photo avec une **classe** : `class="photo"` en HTML, `.photo { width: 200px; }` en CSS. Retire alors l'attribut `width` de l'étape 1.
     * **Bonus** pour les rapides : une bordure, une ombre, une police personnalisée avec `@font-face`, une largeur maximale centrée.
 2. Teste ta page avec WAVE et corrige les erreurs.
    * Assure-toi que tous les textes sont lisibles et ont un bon contraste.
@@ -36,8 +36,8 @@ Termine les **modules 4 à 6 de Nuxy** : premiers pas en CSS, couleurs, cascade.
 - [ ] La couleur de fond d'un élément a été modifiée.
 - [ ] L'alignement d'un texte a été modifié.
 - [ ] La taille de 2-3 textes a été modifiée.
-- [ ] Les liens du menu ont un effet de survol.
-- [ ] Au moins une classe est utilisée.
+- [ ] Les liens du menu ont un effet de survol personnalisé.
+- [ ] La largeur de la photo est fixée en CSS avec la classe `.photo`.
 - [ ] Les textes sont lisibles et bien contrastés (vérifié avec WAVE).
 
 > Commit et push régulièrement sur `main`. Ton site GitHub Pages se met à jour tout seul.
