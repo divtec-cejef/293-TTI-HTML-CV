@@ -18,6 +18,7 @@ Termine les **modules 4 à 6 de Nuxy** : premiers pas en CSS, couleurs, cascade.
 
 ## Ta mission
 
+0. Avant de commencer, crée une nouvelle **branche** `mon-cv-css` à partir de `main`, et travaille uniquement dessus pour cette étape.
 1. Complète ton fichier `css/main.css` et ajoute les styles CSS suivants :
     * Modifie la couleur d'un texte ;
     * Change la couleur de fond d'un élément ;
@@ -40,4 +41,9 @@ Termine les **modules 4 à 6 de Nuxy** : premiers pas en CSS, couleurs, cascade.
 - [ ] La largeur maximale de la photo est fixée en CSS avec la classe `.photo`.
 - [ ] Les textes sont lisibles et bien contrastés (vérifié avec WAVE).
 
-> Commit et push régulièrement sur `main`. Ton site GitHub Pages se met à jour tout seul.
+## Rendu
+
+1. Commit et push régulièrement sur ta branche `mon-cv-css`.
+1. Quand tu as terminé, crée une **Pull Request** de `mon-cv-css` vers `main`.
+1. Rends le lien de ta Pull Request dans le **devoir Teams**.
+1. Après la relecture de ton enseignant, fusionne (merge) ta Pull Request : ton site GitHub Pages se met à jour avec ton CSS.
