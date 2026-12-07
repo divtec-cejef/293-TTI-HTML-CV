@@ -1,92 +1,102 @@
 # Crée ton CV HTML en ligne
 
-**C'est ton tour !** Pour t'entraîner, réalise cet exercice étape par étape.
-
-Une fois que tu as terminé, tu peux comparer, auto-évaluer, ton travail avec la **Check-list**
+**C'est ton tour !** Réalise cet exercice étape par étape.
+Une fois terminé, compare ton travail avec la **Check-list** en bas de page.
 
 ## Contexte
 
 Tu cherches du travail et tu décides de créer ton CV en ligne.
-Pour cela, tu vas devoir créer ta première page HTML.
+Pour cela, tu vas créer ta première page HTML et la publier sur Internet.
 
 > Pour t'aider, tu peux t'inspirer de [cet exemple de CV](https://divtec-cejef.github.io/101-SFA-HTML-CV-01/)
 
 ## Avant de commencer
 
-Suis les cours Treehouse suivants
-1. [Introduction to HTML and CSS (2h)](https://teamtreehouse.com/library/introduction-to-html-and-css)
-2. [HTML Basics (2-3h)](https://teamtreehouse.com/library/html-basics-2)
+Termine les **modules 1 à 3 de Nuxy** : structure d'une page, liens, images et tableaux, HTML sémantique.
 
-_**Alternative :** Fais les 6 chapitres de la [Partie 1 - Maîtrisez les bases de HTML5 ](https://openclassrooms.com/fr/courses/1603881-creez-votre-site-web-avec-html5-et-css3/8061253-tirez-un-maximum-de-ce-cours) du cours [Créez ton site web avec HTML5 et CSS3](https://openclassrooms.com/fr/courses/1603881-creez-votre-site-web-avec-html5-et-css3)_
+## Avant de publier ton CV : tes données personnelles
+
+Ton dépôt et ton site sont **publics** : n'importe qui peut les voir, et un moteur de recherche peut les retrouver, même longtemps après. Une page supprimée reste souvent accessible.
+
+- Ton prénom, ta formation, tes compétences et tes centres d'intérêt : pas de problème.
+- Ton adresse, ton numéro de téléphone, ta date de naissance ou ta photo : ce sont des **données personnelles**. Ne les mets pas.
+- Pour la photo, utilise un **avatar** ou une **illustration**.
+- Pour l'e-mail, une adresse suffit comme contact. Mieux : un **alias** (par exemple avec Proton Pass), que tu peux désactiver en cas de spam.
+
+> **Tu préfères ne rien mettre de toi ?** Pas de souci : fais le CV d'un **personnage fictif**, d'un **artiste** ou d'une personnalité que tu aimes. Le but est d'apprendre le HTML, pas de raconter ta vie.
+
+La bonne question : *« Est-ce que je serais à l'aise si un employeur, un inconnu ou ma famille tombait là-dessus dans cinq ans ? »* Si la réponse est non, ça n'a rien à faire sur la page.
+
+## Mise en place
+
+1. Crée ton dépôt à partir de ce modèle en cliquant sur ce lien : [**Créer mon dépôt CV**](https://github.com/new?template_owner=divtec-cejef&template_name=293-TTI-HTML-CV&name=m293-cv-26-27-prenom-nom&visibility=public)
+   * Owner : vérifie que c'est **ton compte**
+   * Repository name : remplace `prenom-nom` par tes prénom et nom, par exemple `m293-cv-26-27-laure-dinateur` (minuscules, tirets, sans accents)
+   * Visibilité : **Public** (obligatoire pour GitHub Pages)
+   * Laisse **Include all branches** décoché
+1. **Clone** ton nouveau dépôt dans WebStorm (bouton vert **Code → HTTPS**, puis **Clone Repository** dans WebStorm).
+   * Range-le dans un dossier local, **pas dans OneDrive** ni un autre dossier synchronisé.
+1. Pour l'instant, tu travailles **uniquement sur la branche `main`** : tu modifies, tu **commit**, tu **push**.
 
 ## Ta mission
-1. Crée une nouvelle **branche** `mon-cv-html` dans ton dépôt.
-1. Crée et ajoute un fichier `index.html` au dépôt.
+
+1. Crée un fichier `index.html` **à la racine** du dépôt (exactement ce nom, en minuscules).
 1. Lis et mets en pratique les 5 étapes de l'article [Créer une page web de base avec HTML & CSS](https://fallinov.medium.com/cr%C3%A9er-un-page-web-de-base-avec-html-css-2c702e069a0c)
    1. Ajoute les éléments de base à ton fichier `index.html`
-   1. Ajoute le reset CSS _Normalize.css_
-   1. Crée un fichier CSS de base `main.css` et ajoute les styles de base
-   1. Crée et ajoute une **icône** à ton site
-   1. Crée la structure de base de ta page avec un **entête**,
-      un **contenu principal** et un **pied de page**.
-1. Dans l'entête, ajoute une **photo**.
-   * Assure-toi qu'un clic dessus ouvre l'image dans un nouvel onglet.
-1. Toujours dans l'entête, crée un **menu de navigation** avec **trois liens** vers les sections de ta page. Pour l'instant, laisse les liens vides : `<a href="#">Mon Expérience</a>`
+   1. Ajoute le reset CSS _Normalize.css_ (copie-le dans un dossier `css/`)
+   1. Crée un fichier CSS de base `css/main.css` et ajoute les styles de base
+   1. Crée et ajoute une **icône** à ton site (une seule ligne `<link rel="icon">` suffit)
+   1. Crée la structure de base de ta page avec un **entête**, un **contenu principal** et un **pied de page**.
+1. Dans l'entête, ajoute une **image** (avatar ou illustration, voir plus haut).
+   * Un clic dessus ouvre l'image dans un nouvel onglet.
+1. Toujours dans l'entête, crée un **menu de navigation** avec **trois liens** vers les sections de ta page. Pour l'instant, laisse les liens vides : `<a href="#">Mon expérience</a>`
    * Mon expérience
    * Mes compétences
    * Ma formation
 1. Dans le contenu principal, insère ton **nom** et ton **prénom** dans un **titre de niveau 1**.
 1. Juste après le titre principal, ajoute **trois sections** avec un **titre de niveau 2**.
-   * Mon expérience (n'hésite pas à en inventer 😅)
+   * Mon expérience (n'hésite pas à en inventer)
    * Mes compétences (ce que tu maîtrises en informatique)
    * Ma formation (ton parcours scolaire)
-   * _Chaque section doit contenir un paragraphe ou une liste à puces._
-1. Ajoute une ancre à tes titres de niveau 2 en leur ajoutant un attribut `id`.
+   * _Chaque section contient un paragraphe ou une liste à puces._
+1. Ajoute une **ancre** à tes titres de niveau 2 avec un attribut `id`.
     ```html
-    <h2 id="experience">Mon Expérience de fou</h2>
+    <h2 id="experience">Mon expérience</h2>
     ```
-1. Modifie les liens de ton menu pour qu'ils pointent vers tes `id`
+1. Modifie les liens de ton menu pour qu'ils pointent vers tes `id`.
     ```html
-    <a href="#experience">Mon Expérience</a>
+    <a href="#experience">Mon expérience</a>
     ```
-1. Dans le pied de page, ajoute le copyright, l'année et ton adresse e-mail.
-1. Publie ton CV en ligne sur GitHub Pages.
-   * [🎥 Vidéo "Créer et publier une page HTML avec GitHub"](https://www.youtube.com/watch?v=W7Appo5snbQ)
+1. Dans le pied de page, ajoute le copyright, l'**année actuelle** et ton adresse e-mail (cliquable).
+1. Publie ton CV sur **GitHub Pages** : Settings → Pages → Deploy from a branch → `main`, dossier `/ (root)` → Save.
+   * [Vidéo « Créer et publier une page HTML avec GitHub »](https://www.youtube.com/watch?v=W7Appo5snbQ)
 
-> N'oublie pas de **commit** et **push** régulièrement tes modifications sur GitHub.
+> **Commit** et **push** régulièrement. Un bon message de commit complète la phrase « Ce commit va… », par exemple « Ajouter le menu de navigation ».
 
 ## Check-list
 
-✅ Ton CV est bien une page HTML.
+- [ ] Ton CV est une page `index.html` à la racine du dépôt.
+- [ ] Ton nom et ton prénom sont visibles dans l'onglet de la page.
+- [ ] L'icône de la page s'affiche dans l'onglet.
+- [ ] La page contient un entête `<header>`, un contenu principal `<main>` et un pied de page `<footer>`.
+- [ ] Dans l'entête, on trouve ton image (avatar ou illustration).
+- [ ] L'image est un lien qui ouvre l'image dans un nouvel onglet.
+- [ ] Le menu permet d'atteindre les trois sections (expérience, compétences, formation).
+- [ ] Le titre principal est un `<h1>` avec ton nom et ton prénom.
+- [ ] La page a trois sections avec un titre `<h2>`.
+- [ ] Chaque section contient au minimum un paragraphe ou une liste à puces.
+- [ ] Le pied de page affiche le copyright, l'année actuelle et ton e-mail.
+- [ ] Ton e-mail est un lien cliquable (`mailto:`).
+- [ ] Aucune donnée personnelle sensible (adresse, téléphone, date de naissance, photo).
+- [ ] Noms de fichiers en minuscules, sans espace ni accent.
+- [ ] Ton CV est publié sur GitHub Pages.
 
-✅ Ton nom et prénom sont visibles dans l'onglet de la page.
+## Rendu
 
-✅ L'icône de la page s'affiche correctement dans l'onglet.
-
-✅ Le contenu de ta page contient un entête `<header>`, un contenu principal `<main>` et un pied de page `<footer>`.
-
-✅ Dans l'entête, on trouve ta photo
-
-✅ Ta photo est un lien cliquable qui ouvre l'image dans un nouvel onglet.
-
-✅ Le menu de navigation te permet d'atteindre les trois sections de ton CV (expérience, compétences, formation).
-
-✅ Le titre principal est un `<h1>` et contient ton nom et prénom.
-
-✅ Ta page a trois sections avec un titre `<h2>` :
-  * Mon expérience
-  * Mes compétences
-  * Ma formation
-
-✅ Chaque section contient au minimum un paragraphe ou une liste à puce.
-
-✅ Dans le pied de page, on voit '©2023' suivi de ton adresse e-mail.
-
-✅ Ton e-mail est un lien cliquable qui permet d'envoyer un e-mail directement.
-
-✅ Ton CV est publié en ligne sur GitHub Pages.
-
-Quand tu as terminé, crée une **Pull Request** `mon-cv-html` et demande une **review** à ton enseignant.
+Dans le **devoir Teams**, rends :
+1. L'adresse de ton site GitHub Pages (du type `https://ton-compte.github.io/m293-cv-26-27-prenom-nom/`)
+1. Le lien de ton dépôt GitHub
 
 # Prochaine étape
-La suite se passe dans le fichier [etape2.md](etape2.md)
+
+La suite se passe dans le fichier [etape2.md](etape2.md).
