@@ -41,10 +41,11 @@ La bonne question : *« Est-ce que je serais à l'aise si un employeur, un incon
 ## Ta mission
 
 1. Crée un fichier `index.html` **à la racine** du dépôt (exactement ce nom, en minuscules).
-1. Lis et mets en pratique les 5 étapes de l'article [Créer une page web de base avec HTML & CSS](https://fallinov.medium.com/cr%C3%A9er-un-page-web-de-base-avec-html-css-2c702e069a0c)
+1. Lis et mets en pratique les 5 étapes de l'article [Créer une page web de base avec HTML et CSS](https://m293.tirtho.ch/articles/page-web-de-base/)
    1. Ajoute les éléments de base à ton fichier `index.html`
    1. Ajoute le reset CSS _Normalize.css_ (copie-le dans un dossier `css/`)
    1. Crée un fichier CSS de base `css/main.css` et ajoute les styles de base
+      * Le nom du fichier CSS est libre (`main.css`, `style.css`...), tant que ton `<link>` pointe dessus. Dans cet exercice, on utilise `css/main.css`.
    1. Crée et ajoute une **icône** à ton site (une seule ligne `<link rel="icon">` suffit)
    1. Crée la structure de base de ta page avec un **entête**, un **contenu principal** et un **pied de page**.
 1. Dans l'entête, ajoute une **image** (avatar ou illustration, voir plus haut).
@@ -54,7 +55,7 @@ La bonne question : *« Est-ce que je serais à l'aise si un employeur, un incon
    * Mes compétences
    * Ma formation
 1. Dans le contenu principal, insère ton **nom** et ton **prénom** dans un **titre de niveau 1**.
-1. Juste après le titre principal, ajoute **trois sections** avec un **titre de niveau 2**.
+1. Juste après le titre principal, ajoute **trois `<section>`**, chacune avec un **titre `<h2>`**.
    * Mon expérience (n'hésite pas à en inventer)
    * Mes compétences (ce que tu maîtrises en informatique)
    * Ma formation (ton parcours scolaire)
@@ -83,7 +84,7 @@ La bonne question : *« Est-ce que je serais à l'aise si un employeur, un incon
 - [ ] L'image est un lien qui ouvre l'image dans un nouvel onglet.
 - [ ] Le menu permet d'atteindre les trois sections (expérience, compétences, formation).
 - [ ] Le titre principal est un `<h1>` avec ton nom et ton prénom.
-- [ ] La page a trois sections avec un titre `<h2>`.
+- [ ] La page a trois `<section>`, chacune avec un titre `<h2>`.
 - [ ] Chaque section contient au minimum un paragraphe ou une liste à puces.
 - [ ] Le pied de page affiche le copyright, l'année actuelle et ton e-mail.
 - [ ] Ton e-mail est un lien cliquable (`mailto:`).
